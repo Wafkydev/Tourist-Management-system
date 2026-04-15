@@ -1,0 +1,95 @@
+/* RUJUKAN: Warna latar belakang sistem */
+/* =========================
+    BACKGROUND
+========================= */
+body.bg-blue {
+    background-image: url('image.png'); /* letak path gambar */
+    background-size: cover;       /* bagi penuh screen */
+    background-position: center;  /* center image */
+    background-repeat: no-repeat; /* elak repeat */
+    
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+
+/* =========================
+   LAYOUT FIX
+========================= */
+.container {
+    background: transparent !important;
+}
+
+/* =========================
+   FORM INPUT
+========================= */
+input, select, textarea {
+    color: black !important;
+}
+
+/* RUJUKAN: Rekaan table data */
+/* =========================
+    TABLE
+========================= */
+table {
+    background: white;
+    color: black;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* RUJUKAN: Style komponen button */
+/* =========================
+    BUTTON PRIMARY
+========================= */
+.btn-primary {
+    background: linear-gradient(to right, #2563eb, #3b82f6);
+    border: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(to right, #1d4ed8, #2563eb);
+    transform: translateY(-1px);
+}
+
+/* =========================
+   SECTION BOX (UI IMPROVE)
+========================= */
+.section-box {
+    background: #f9fafb;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   PRINT MODE
+========================= */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    body {
+        background: white !important;
+    }
+
+    .main-container {
+        box-shadow: none !important;
+        border: none !important;
+    }
+}
+
+label {
+    /* RUJUKAN: Tulisan label borang */
+    margin-bottom: 5px;
+}
+
+.form-control,
+.form-select {
+    margin-bottom: 15px;
+}
